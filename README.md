@@ -19,8 +19,6 @@ Your files never touch a server. Every operation — merge, compress, OCR, redac
 
 <video src="https://github.com/KuntalRathod/paperkit/raw/main/docs/paperkit-demo.mp4" controls muted width="100%"></video>
 
-<sub>43-second product demo · <a href="docs/paperkit-demo.mp4">Download the video</a></sub>
-
 </div>
 
 ---
